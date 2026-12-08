@@ -1,0 +1,4 @@
+# the supplied data files are not committed: external.parquet is the only extra data file allowed
+data/
+__pycache__/
+.DS_Store
